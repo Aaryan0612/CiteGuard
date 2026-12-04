@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #dbeafe;
+    color: #0f172a;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border: 3px solid transparent;
+    background-clip: content-box;
+    border-radius: 999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: #94a3b8;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .display-title {
+    @apply font-serif text-3xl font-medium leading-[1.1] tracking-[-0.02em] text-ink sm:text-4xl;
+  }
+
+  .display-title-lg {
+    @apply font-serif text-4xl font-medium leading-[1.06] tracking-[-0.025em] text-ink sm:text-5xl;
+  }
+
+  .lede {
+    @apply max-w-prose text-base leading-relaxed text-ink-secondary sm:text-lg;
+  }
+
+  .meta {
+    @apply text-2xs text-ink-muted;
+  }
+
+  .mono-id {
+    @apply break-all font-mono text-xs text-ink-secondary;
+  }
+
+  .surface {
+    @apply rounded-xl border border-line bg-surface;
+  }
+
+  .page-rule {
+    position: relative;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .page-rule::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 48px;
+    height: 2px;
+    background-color: #2563eb;
+  }
+
+  .raw-citation {
+    @apply whitespace-pre-wrap break-words font-serif text-base leading-relaxed text-ink;
+  }
+
+  .prose-research {
+    max-width: 72ch;
+    @apply text-base leading-relaxed text-ink-secondary;
+  }
+
+  .table-numeric {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] -translate-y-24 rounded-md bg-ink px-4 py-2 text-sm font-medium text-white transition-transform focus:translate-y-0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
