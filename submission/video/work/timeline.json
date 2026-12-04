@@ -1,0 +1,526 @@
+{
+  "teaser_duration": 22.0,
+  "teaser_segments": [
+    {
+      "id": "T01",
+      "scene": "hook",
+      "start": 0.3,
+      "end": 5.148,
+      "duration": 4.848,
+      "text": "AI citations look real. Correct layout, believable journals, even a DOI.",
+      "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/T01.wav"
+    },
+    {
+      "id": "T02",
+      "scene": "tension",
+      "start": 5.528,
+      "end": 9.966,
+      "duration": 4.438,
+      "text": "Until the author is wrong, the year slips, or the link breaks.",
+      "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/T02.wav"
+    },
+    {
+      "id": "T03",
+      "scene": "reveal",
+      "start": 10.346,
+      "end": 15.884,
+      "duration": 5.538,
+      "text": "Meet CiteGuard. It checks Crossref, OpenAlex, and arXiv, field by field.",
+      "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/T03.wav"
+    },
+    {
+      "id": "T04",
+      "scene": "outro",
+      "start": 16.204,
+      "end": 19.793,
+      "duration": 3.589,
+      "text": "CiteGuard. Verify the reference. Inspect the evidence.",
+      "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/T04.wav"
+    }
+  ],
+  "master_duration": 483.99,
+  "total_words": 979,
+  "wpm": 121.4,
+  "scenes": [
+    {
+      "scene": "scene1",
+      "start": 0.0,
+      "end": 19.199,
+      "duration": 19.199,
+      "segments": [
+        {
+          "id": "S01a",
+          "scene": "scene1",
+          "start": 0.55,
+          "end": 8.142,
+          "duration": 7.592,
+          "text": "Imagine preparing a research assignment. You ask an AI tool for academic references, and the list looks completely genuine.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S01a.wav"
+        },
+        {
+          "id": "S01b",
+          "scene": "scene1",
+          "start": 8.592,
+          "end": 13.942,
+          "duration": 5.351,
+          "text": "But what if an author is wrong, the journal doesn't match, or the paper isn't in your sources?",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S01b.wav"
+        },
+        {
+          "id": "S01c",
+          "scene": "scene1",
+          "start": 14.392,
+          "end": 18.499,
+          "duration": 4.106,
+          "text": "Meet CiteGuard \u2014 an evidence-first academic reference verifier.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S01c.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene2",
+      "start": 19.199,
+      "end": 59.117,
+      "duration": 39.918,
+      "segments": [
+        {
+          "id": "S02a",
+          "scene": "scene2",
+          "start": 19.849,
+          "end": 26.585,
+          "duration": 6.736,
+          "text": "Think of a citation as a research paper's identity card. It tells readers which published study we are talking about.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S02a.wav"
+        },
+        {
+          "id": "S02b",
+          "scene": "scene2",
+          "start": 27.035,
+          "end": 41.262,
+          "duration": 14.227,
+          "text": "Every academic citation carries bibliographic metadata: the paper's title, author names, publication year, journal or conference, and a persistent DOI \u2014 a permanent serial number for a digital publication \u2014 or an arXiv ID.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S02b.wav"
+        },
+        {
+          "id": "S02c",
+          "scene": "scene2",
+          "start": 41.712,
+          "end": 51.244,
+          "duration": 9.532,
+          "text": "Just like an altered ID card, a citation can display a genuine paper title paired with a wrong author, wrong year, swapped journal, or broken DOI.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S02c.wav"
+        },
+        {
+          "id": "S02d",
+          "scene": "scene2",
+          "start": 51.694,
+          "end": 58.417,
+          "duration": 6.722,
+          "text": "Before trusting a reference in your own work, you need to verify those details against the original scholarly record.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S02d.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene3",
+      "start": 59.117,
+      "end": 87.786,
+      "duration": 28.669,
+      "segments": [
+        {
+          "id": "S03a",
+          "scene": "scene3",
+          "start": 59.767,
+          "end": 69.713,
+          "duration": 9.946,
+          "text": "That is why we built CiteGuard: an evidence-first academic reference verification system designed to help students and researchers check bibliographies before submitting.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S03a.wav"
+        },
+        {
+          "id": "S03b",
+          "scene": "scene3",
+          "start": 70.163,
+          "end": 78.758,
+          "duration": 8.595,
+          "text": "University students, research scholars, academic reviewers, and anyone checking references can inspect real evidence instead of guessing.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S03b.wav"
+        },
+        {
+          "id": "S03c",
+          "scene": "scene3",
+          "start": 79.208,
+          "end": 87.086,
+          "duration": 7.877,
+          "text": "Here on the live CiteGuard Dashboard, saved audits, provider coverage, and clear status summaries are immediately accessible.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S03c.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene4",
+      "start": 87.786,
+      "end": 124.005,
+      "duration": 36.219,
+      "segments": [
+        {
+          "id": "S04a",
+          "scene": "scene4",
+          "start": 88.436,
+          "end": 98.699,
+          "duration": 10.264,
+          "text": "Behind the dashboard runs a clean five-step workflow. Paste your reference or bibliography, and CiteGuard extracts its metadata cleanly while preserving your original text unchanged.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S04a.wav"
+        },
+        {
+          "id": "S04b",
+          "scene": "scene4",
+          "start": 99.149,
+          "end": 112.593,
+          "duration": 13.444,
+          "text": "Crossref, OpenAlex, and arXiv work like large academic catalogues. CiteGuard searches these catalogues, retrieves publication information, and compares submitted fields against recorded metadata.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S04b.wav"
+        },
+        {
+          "id": "S04c",
+          "scene": "scene4",
+          "start": 113.043,
+          "end": 123.305,
+          "duration": 10.262,
+          "text": "Optional Gemini extraction assists with messy formatting, while deterministic matching rules using scholarly records always decide the verification result.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S04c.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5a",
+      "start": 124.005,
+      "end": 156.473,
+      "duration": 32.468,
+      "segments": [
+        {
+          "id": "S05a",
+          "scene": "scene5a",
+          "start": 124.655,
+          "end": 129.674,
+          "duration": 5.019,
+          "text": "Let's explore the live application. From the Dashboard, we navigate to Verify.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05a.wav"
+        },
+        {
+          "id": "S05b",
+          "scene": "scene5a",
+          "start": 130.124,
+          "end": 143.444,
+          "duration": 13.32,
+          "text": "You can paste a single DOI, a paper title, an arXiv ID, BibTeX, or a full reference list up to twenty citations. CiteGuard audits pasted reference text rather than uploading complete research-paper PDFs.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05b.wav"
+        },
+        {
+          "id": "S05c",
+          "scene": "scene5a",
+          "start": 143.894,
+          "end": 155.873,
+          "duration": 11.979,
+          "text": "Selecting Bibliography mode, we load Set One Valid, enable arXiv alongside Crossref and OpenAlex, and preview parsed entries cleanly at zero API cost.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05c.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5b",
+      "start": 156.473,
+      "end": 191.571,
+      "duration": 35.098,
+      "segments": [
+        {
+          "id": "S05d",
+          "scene": "scene5b",
+          "start": 157.123,
+          "end": 166.82,
+          "duration": 9.697,
+          "text": "Clicking Run Verification queries the live scholarly catalogues. Opening Reference Zero One \u2014 Walters and Wilder, 2023 \u2014 shows Verified Match.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05d.wav"
+        },
+        {
+          "id": "S05e",
+          "scene": "scene5b",
+          "start": 167.27,
+          "end": 181.478,
+          "duration": 14.208,
+          "text": "The system found a strong matching publication record, and every comparable field agrees: title, authors, year, Scientific Reports volume 13 issue 1 article 14045, and the resolved DOI.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05e.wav"
+        },
+        {
+          "id": "S05f",
+          "scene": "scene5b",
+          "start": 181.928,
+          "end": 190.971,
+          "duration": 9.043,
+          "text": "Direct evidence links to Crossref and OpenAlex sit beside the comparison so any human reviewer can verify the underlying publication record.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05f.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5c",
+      "start": 191.571,
+      "end": 227.318,
+      "duration": 35.747,
+      "segments": [
+        {
+          "id": "S05g",
+          "scene": "scene5c",
+          "start": 192.221,
+          "end": 201.485,
+          "duration": 9.263,
+          "text": "Next, let's check an altered reference: Vaswani and Smith, 2019, Attention Is All You Need, Nature. CiteGuard returns Metadata Mismatch.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05g.wav"
+        },
+        {
+          "id": "S05h",
+          "scene": "scene5c",
+          "start": 201.935,
+          "end": 212.851,
+          "duration": 10.916,
+          "text": "Notice something important. CiteGuard does not simply search for the title and stop when it finds something similar. It compares individual fields to catch a real paper cited inaccurately.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05h.wav"
+        },
+        {
+          "id": "S05i",
+          "scene": "scene5c",
+          "start": 213.301,
+          "end": 226.718,
+          "duration": 13.417,
+          "text": "Against live arXiv record 1706.03762, CiteGuard clearly exposes the author mismatch for J. Smith, year 2019 versus 2017, and venue Nature.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05i.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5d",
+      "start": 227.318,
+      "end": 261.2,
+      "duration": 33.882,
+      "segments": [
+        {
+          "id": "S05j",
+          "scene": "scene5d",
+          "start": 227.968,
+          "end": 237.938,
+          "duration": 9.97,
+          "text": "Next, compare two distinct outcomes. Submitting Walters and Wilder without year, journal, or DOI yields Incomplete while preserving the raw citation unchanged.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05j.wav"
+        },
+        {
+          "id": "S05k",
+          "scene": "scene5d",
+          "start": 238.388,
+          "end": 252.469,
+          "duration": 14.081,
+          "text": "By contrast, our synthetic Kulkarni and Vance reference returns Unresolved. Incomplete means details are missing. Unresolved means no reliable match was established in searched sources \u2014 never proof of fabrication.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05k.wav"
+        },
+        {
+          "id": "S05l",
+          "scene": "scene5d",
+          "start": 252.919,
+          "end": 260.6,
+          "duration": 7.681,
+          "text": "Opening provider traces confirms Crossref and OpenAlex ran title searches plus a 404 DOI lookup cleanly.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05l.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5e",
+      "start": 261.2,
+      "end": 283.983,
+      "duration": 22.783,
+      "segments": [
+        {
+          "id": "S05m",
+          "scene": "scene5e",
+          "start": 261.85,
+          "end": 271.634,
+          "duration": 9.785,
+          "text": "Now inspect Wakefield and colleagues, 1998 in The Lancet. CiteGuard assigns Verified Match for identity alongside a separate Retraction Notice flag.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05m.wav"
+        },
+        {
+          "id": "S05n",
+          "scene": "scene5e",
+          "start": 272.084,
+          "end": 283.433,
+          "duration": 11.348,
+          "text": "This distinction matters. A publication can genuinely exist and still have been retracted. CiteGuard keeps identity status separate from integrity flags and links the retraction DOI.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05n.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene5f",
+      "start": 283.983,
+      "end": 300.828,
+      "duration": 16.845,
+      "segments": [
+        {
+          "id": "S05o",
+          "scene": "scene5f",
+          "start": 284.633,
+          "end": 300.128,
+          "duration": 15.496,
+          "text": "After inspecting evidence, users review field mismatches, compare retrieved candidates, copy verified APA 7, IEEE, or BibTeX corrections only when unambiguous, log human notes, and export a complete report.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S05o.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene6",
+      "start": 300.828,
+      "end": 358.973,
+      "duration": 58.145,
+      "segments": [
+        {
+          "id": "S06a",
+          "scene": "scene6",
+          "start": 301.478,
+          "end": 309.734,
+          "duration": 8.256,
+          "text": "Inside CiteGuard's Prompt Lab, we tested three prompt designs across five references on live Gemini 3.5 Flash Lite.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S06a.wav"
+        },
+        {
+          "id": "S06b",
+          "scene": "scene6",
+          "start": 310.184,
+          "end": 322.67,
+          "duration": 12.486,
+          "text": "V1 used a minimal naive instruction. V2 added structured auditor constraints. V3 injected live Crossref, OpenAlex, and arXiv candidate records right into the prompt.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S06b.wav"
+        },
+        {
+          "id": "S06c",
+          "scene": "scene6",
+          "start": 323.12,
+          "end": 333.22,
+          "duration": 10.101,
+          "text": "An AI model can sound confident even when wrong. Better prompts improve clarity and formatting, yet prompts alone cannot establish scholarly truth.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S06c.wav"
+        },
+        {
+          "id": "S06d",
+          "scene": "scene6",
+          "start": 333.67,
+          "end": 358.273,
+          "duration": 24.603,
+          "text": "In sequential live testing, 14 of 15 outputs completed alongside one transient service error. V1 matched just 2 of 5 labels and invented a wrong journal. V2 matched 5 completed runs yet speculated on synthetic text. V3 stayed record-grounded yet called incomplete I01 verified match \u2014 proving deterministic rules remain essential.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S06d.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene7",
+      "start": 358.973,
+      "end": 397.764,
+      "duration": 38.791,
+      "segments": [
+        {
+          "id": "S07a",
+          "scene": "scene7",
+          "start": 359.623,
+          "end": 374.073,
+          "duration": 14.449,
+          "text": "To evaluate CiteGuard rigorously, we tested five reference sets of three entries each: Valid, Incomplete, Incorrect Frankenstein, Unresolved Synthetic, and Edge Cases \u2014 15 references and five formal tests.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S07a.wav"
+        },
+        {
+          "id": "S07b",
+          "scene": "scene7",
+          "start": 374.523,
+          "end": 387.757,
+          "duration": 13.234,
+          "text": "Across this controlled evaluation, all five formal tests TC01 through TC05 passed, and all 15 primary classifications matched our frozen ground truth with zero false positives.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S07b.wav"
+        },
+        {
+          "id": "S07c",
+          "scene": "scene7",
+          "start": 388.207,
+          "end": 397.064,
+          "duration": 8.857,
+          "text": "These results describe our small, controlled evaluation dataset. They should not be interpreted as proof of 100 percent accuracy across all academic references.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S07c.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene8",
+      "start": 397.764,
+      "end": 422.695,
+      "duration": 24.931,
+      "segments": [
+        {
+          "id": "S08a",
+          "scene": "scene8",
+          "start": 398.414,
+          "end": 410.593,
+          "duration": 12.18,
+          "text": "Opening History shows persistence across sessions. CiteGuard saves every audit using SQLite \u2014 a self-contained database right on disk \u2014 so earlier checks survive reloads and restarts.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S08a.wav"
+        },
+        {
+          "id": "S08b",
+          "scene": "scene8",
+          "start": 411.043,
+          "end": 421.995,
+          "duration": 10.952,
+          "text": "Every saved run retains submitted text, field differences, source snapshots, provider traces, human review history, and reproducible JSON, CSV, and PDF exports.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S08b.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene9",
+      "start": 422.695,
+      "end": 441.411,
+      "duration": 18.716,
+      "segments": [
+        {
+          "id": "S09a",
+          "scene": "scene9",
+          "start": 423.345,
+          "end": 440.711,
+          "duration": 17.366,
+          "text": "At the system level, five clean layers work together: React renders the interface, FastAPI handles backend requests, Crossref, OpenAlex, and arXiv serve as academic catalogues, deterministic rules classify every citation, and SQLite stores the full audit trail.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S09a.wav"
+        }
+      ]
+    },
+    {
+      "scene": "scene10",
+      "start": 441.411,
+      "end": 483.99,
+      "duration": 42.579,
+      "segments": [
+        {
+          "id": "S10a",
+          "scene": "scene10",
+          "start": 442.061,
+          "end": 465.749,
+          "duration": 23.688,
+          "text": "Before closing, let's note honest limitations. CiteGuard checks bibliographic identity and metadata rather than whether a paper supports in-text scientific claims. Full PDF upload is not implemented, coverage depends on enabled sources, unresolved never proves fabrication, ranking match scores are heuristics rather than probabilities, and Gemini stays optional.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S10a.wav"
+        },
+        {
+          "id": "S10b",
+          "scene": "scene10",
+          "start": 466.499,
+          "end": 480.586,
+          "duration": 14.087,
+          "text": "Academic work depends on trustworthy sources. CiteGuard helps make reference verification transparent by showing not just a verdict, but the evidence behind it. CiteGuard. Verify the reference. Inspect the evidence. Research with confidence.",
+          "wav": "/Users/aaryan_kuchekar/Documents/ITM/Sem3/sprint2/AI_tools/CiteGuard/submission/video/work/audio/vo/S10b.wav"
+        }
+      ]
+    }
+  ]
+}

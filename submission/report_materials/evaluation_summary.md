@@ -56,8 +56,12 @@ All five formal test cases documented in [test_cases.md](../evaluation/test_case
 
 ## 5. Prompt Engineering Comparison Findings
 
-- All three prompt versions (`v1_naive`, `v2_structured`, `v3_evidence_grounded`) were rendered through `POST /api/prompts/compare` (`dry_run: true`) across `V01`, `I01`, `F01`, `U01`, and `E02` alongside live retrieved scholarly records and CiteGuard's deterministic statuses ([prompt_comparison.md](../evaluation/prompt_comparison.md), [prompt_lab_dry_run.png](../evidence/screenshots/prompt_lab_dry_run.png)).
-- **Live Gemini model execution is NOT RUN** because `GEMINI_API_KEY` is unset (`llm_available: false`); therefore, model latency, JSON validity rates, and live hallucination rates are not claimed.
+- All three prompt versions (`v1_naive`, `v2_structured`, `v3_evidence_grounded`) were executed both in dry-run mode and **live** via `POST /api/prompts/compare` (`dry_run: false`, model `gemini-3.5-flash-lite`) across `V01`, `I01`, `F01`, `U01`, and `E02` alongside live retrieved scholarly records and CiteGuard's deterministic statuses ([prompt_comparison.md](../evaluation/prompt_comparison.md), [prompt_lab_live.json](../evidence/prompt_lab_live.json), [prompt_lab_live_sequential.json](../evidence/prompt_lab_live_sequential.json)).
+- **Live JSON validity & reliability:** Single-batch burst execution achieved `9 / 15` (`60.0%`) structured JSON completions (`6` transient Gemini preview `ServerError` failures); spaced sequential execution (`2.5s` pacing) achieved `14 / 15` (`93.3%`, with `V01` V3 hitting `1` transient `ServerError` after succeeding at `1240ms` in the batch run).
+- **Prompt fidelity findings:**
+  - `v1_naive` achieved only `2 / 5` status matches in sequential Run B, hallucinated a wrong journal (*Journal of Librarianship and Information Science* instead of *Scientific Reports*) on `I01`, conflated retraction with `metadata_mismatch` on `E02`, and claimed `U01` was *"fabricated"* without database proof.
+  - `v2_structured` achieved `5 / 5` status matches in Run B when completed cleanly, catching `incomplete` on `I01` while still speculating on synthetic `U01` buzzwords from parametric priors.
+  - `v3_evidence_grounded` never hallucinated outside metadata, maintained neutral `unresolved` wording on `U01`, and flagged `E02` retraction separately, while classifying `I01` as `verified_match` because omitted-field override rules live cleanly in CiteGuard's deterministic classifier rather than prompt prose.
 
 ---
 
@@ -71,7 +75,7 @@ All five formal test cases documented in [test_cases.md](../evaluation/test_case
 
 ## 7. Known Limitations
 
-1. **Live Gemini comparison not executed:** Requires configuring `GEMINI_API_KEY` in `backend/.env`.
+1. **Transient Gemini preview `ServerError` under burst calls:** `gemini-3.5-flash-lite` preview exhibited intermittent HTTP 5xx `ServerError` responses (`6/15` in batch burst mode, `1/15` in `2.5s`-spaced sequential mode). Deterministic verification availability remained `100%` because LLM execution is strictly advisory/optional.
 2. **Optional Semantic Scholar omitted from the 5-set batch:** Unauthenticated Semantic Scholar queries are susceptible to HTTP 429 rate limits, so the controlled runs used CiteGuard's three primary providers (`crossref`, `openalex`, `arxiv`).
 3. **Zero `conflicting_records` sample in the 15-reference set:** The deterministic `conflicting_records` branch is verified in automated unit tests ([test_verification.py](../../backend/tests/test_verification.py)) rather than triggered by the 15 starter references.
 4. **Small controlled sample size ($N=15$):** Accuracy (`15/15`) demonstrates functional correctness on the Case Study 33 scenarios, not broad prevalence across arbitrary bibliographies.

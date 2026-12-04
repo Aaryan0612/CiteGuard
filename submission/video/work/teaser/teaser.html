@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CiteGuard — 22s Launch Teaser</title>
+  <style>
+    html, body { margin: 0; padding: 0; background: #0F172A; overflow: hidden; }
+    canvas { display: block; width: 1920px; height: 1080px; }
+  </style>
+  <script src="/springs.js"></script>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const C = document.getElementById('c');
+const ctx = C.getContext('2d');
+const W = 1920, H = 1080;
+window.FILM_DURATION = 22.0;
+
+const COLORS = {
+  dark: '#0F172A',
+  darkCard: '#1E293B',
+  darkBorder: '#334155',
+  paper: '#FAFAFA',
+  surface: '#FFFFFF',
+  line: '#E5E7EB',
+  ink: '#0F172A',
+  ink2: '#475569',
+  muted: '#64748B',
+  accent: '#2563EB',
+  accentSoft: '#EFF6FF',
+  verifiedBg: '#ECFDF5', verifiedFg: '#047857', verifiedLine: '#A7F3D0',
+  mismatchBg: '#FFFBEB', mismatchFg: '#B45309', mismatchLine: '#FDE68A',
+  retractBg: '#FEF2F2', retractFg: '#991B1B', retractLine: '#FECACA',
+};
+
+const FONT_SERIF = 'Georgia, "Iowan Old Style", serif';
+const FONT_SANS = '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+const FONT_MONO = '"SFMono-Regular", Menlo, monospace';
+
+let CAPTIONS = [];
+
+const PLATES = {};
+const PLATE_URLS = {
+  v01: '/captures/cap_verify_run_v01/f_0052.png',
+  f01: '/captures/cap_tc03_f01/f_0032.png',
+  e02: '/captures/cap_tc05_e02/f_0030.png',
+};
+
+let loaded = 0;
+const totalPlates = Object.keys(PLATE_URLS).length;
+let timelineLoaded = false;
+window.READY = false;
+fetch('/timeline.json').then(r => r.json()).then(tl => {
+  CAPTIONS = tl.teaser_segments.map(s => [s.start, s.end, s.text]);
+  timelineLoaded = true;
+  if (loaded === totalPlates) document.fonts.ready.then(() => { window.READY = true; });
+});
+for (const [k, url] of Object.entries(PLATE_URLS)) {
+  const img = new Image();
+  img.onload = () => {
+    PLATES[k] = img;
+    loaded++;
+    if (loaded === totalPlates && timelineLoaded) {
+      document.fonts.ready.then(() => { window.READY = true; });
+    }
+  };
+  img.src = url;
+}
+
+function rrect(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.roundRect(x, y, w, h, r);
+}
+
+function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+function drawBadge(x, y, label, bg, fg, border) {
+  ctx.font = `600 22px ${FONT_SANS}`;
+  const tw = ctx.measureText(label).width;
+  const bw = tw + 36, bh = 42;
+  ctx.save();
+  rrect(x, y, bw, bh, 999);
+  ctx.fillStyle = bg; ctx.fill();
+  ctx.strokeStyle = border; ctx.lineWidth = 1.5; ctx.stroke();
+  ctx.fillStyle = fg;
+  ctx.textBaseline = 'middle';
+  ctx.fillText(label, x + 18, y + bh / 2 + 1);
+  ctx.restore();
+  return bw;
+}
+
+function drawCaption(t) {
+  let active = null;
+  for (const [st, en, txt] of CAPTIONS) {
+    if (t >= st && t <= en) { active = txt; break; }
+  }
+  if (!active) return;
+  ctx.save();
+  const font = `500 42px ${FONT_SANS}`;
+  const lines = wrapCaption(active, 1570, font);
+  const bh = Math.max(76, 30 + lines.length * 48);
+  const bx = 145, by = 1080 - bh - 28, bw = 1630;
+  rrect(bx, by, bw, bh, 14);
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.94)'; ctx.fill();
+  ctx.strokeStyle = 'rgba(203, 213, 225, 0.38)'; ctx.lineWidth = 1.3; ctx.stroke();
+  ctx.fillStyle = '#60A5FA'; ctx.fillRect(bx + 24, by + 18, 5, bh - 36);
+  ctx.fillStyle = '#F8FAFC';
+  ctx.font = font; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  lines.slice(0, 2).forEach((line, i) => ctx.fillText(line, W / 2, by + bh / 2 + (i - (lines.length - 1) / 2) * 48, 1570));
+  ctx.restore();
+}
+
+function wrapCaption(text, maxW, font) {
+  ctx.font = font;
+  const words = text.split(/\s+/);
+  const lines = [];
+  let line = '';
+  for (const word of words) {
+    const candidate = line ? `${line} ${word}` : word;
+    if (line && ctx.measureText(candidate).width > maxW) {
+      lines.push(line);
+      line = word;
+    } else line = candidate;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+window.renderFrame = function(t) {
+  ctx.clearRect(0, 0, W, H);
+
+  // Beat 1 & 2 (0 -> 10.25s): Dark cinema stage
+  if (t < 10.25) {
+    ctx.fillStyle = COLORS.dark;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle geometric framing lines (academic grid hint, very faint)
+    ctx.save();
+    ctx.strokeStyle = 'rgba(148, 163, 184, 0.08)';
+    ctx.lineWidth = 1;
+    for (let x = 160; x < W; x += 160) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+    for (let y = 160; y < H; y += 160) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    ctx.restore();
+
+    // Hero headline lockup at top-left, crisp frame 0 presence + stacked second phrase
+    const p1 = 1.0; // visible from frame 0
+    const p2 = Spring.unit(t - 1.5, 'heavy');
+    const isTension = t >= 6.0;
+    const tShift = Spring.unit(t - 6.0, 'camera');
+
+    ctx.save();
+    ctx.textBaseline = 'alphabetic';
+    ctx.font = `600 22px ${FONT_MONO}`;
+    ctx.fillStyle = isTension ? '#FBBF24' : '#60A5FA';
+    ctx.fillText(isTension ? 'FIELD AUDIT ALERT' : 'AI-GENERATED BIBLIOGRAPHY', 160, 145);
+
+    ctx.font = `500 78px ${FONT_SERIF}`;
+    ctx.fillStyle = '#F8FAFC';
+    if (!isTension) {
+      ctx.fillText('AI citations look real.', 160, 232);
+      ctx.globalAlpha = clamp(p2, 0, 1);
+      ctx.fillStyle = '#93C5FD';
+      ctx.fillText('Until you inspect every field.', 160, 322 - (1 - p2) * 18);
+    } else {
+      ctx.fillText('One citation.', 160, 232);
+      ctx.fillStyle = '#FCD34D';
+      ctx.fillText('Three hidden errors.', 160, 322 - (1 - tShift) * 14);
+    }
+    ctx.restore();
+
+    // Central believable citation card (splits cleanly into 5 field pills from t=2.8)
+    const split = Spring.unit(t - 2.6, 'camera');
+    const cardW = 1600;
+    const baseCardX = 160;
+    const cardTop = 390;
+
+    if (split < 0.05) {
+      rrect(baseCardX, cardTop, cardW, 240, 20);
+      ctx.fillStyle = COLORS.darkCard; ctx.fill();
+      ctx.strokeStyle = COLORS.darkBorder; ctx.lineWidth = 2; ctx.stroke();
+      ctx.font = `400 38px ${FONT_SERIF}`;
+      ctx.fillStyle = '#F8FAFC';
+      ctx.fillText('Vaswani, A., & Smith, J. (2019). Attention Is All You Need.', baseCardX + 52, cardTop + 98);
+      ctx.font = `italic 34px ${FONT_SERIF}`;
+      ctx.fillStyle = '#CBD5E1';
+      ctx.fillText('Nature.   https://doi.org/10.9999/unavailable', baseCardX + 52, cardTop + 166);
+    } else {
+      const fields = [
+        { k: 'TITLE', v: 'Attention Is All You Need', err: false, note: 'Matches arXiv:1706.03762' },
+        { k: 'AUTHORS', v: 'Vaswani, A., & Smith, J.', err: true, note: 'Mismatch: J. Smith absent' },
+        { k: 'YEAR', v: '2019', err: true, note: 'Mismatch: Published 2017' },
+        { k: 'VENUE', v: 'Nature', err: true, note: 'Mismatch: NeurIPS / arXiv' },
+        { k: 'DOI / ID', v: '10.9999/unavailable', err: true, note: 'HTTP 404 — Not resolved' },
+      ];
+      fields.forEach((f, idx) => {
+        const delay = 2.6 + idx * 0.22;
+        const u = Spring.unit(t - delay, 'snappy');
+        const rowY = cardTop + idx * 102;
+        const offset = (1 - u) * 32;
+        const alertOn = t >= 5.75 + idx * 0.32 && f.err;
+        const alertU = alertOn ? Spring.unit(t - (5.75 + idx * 0.32), 'snappy') : 0;
+
+        ctx.save();
+        ctx.globalAlpha = clamp(u, 0, 1);
+        rrect(baseCardX, rowY + offset, cardW, 86, 14);
+        ctx.fillStyle = alertOn ? 'rgba(180, 83, 9, 0.16)' : COLORS.darkCard;
+        ctx.fill();
+        ctx.strokeStyle = alertOn ? '#F59E0B' : COLORS.darkBorder;
+        ctx.lineWidth = alertOn ? 2 : 1.5;
+        ctx.stroke();
+
+        ctx.font = `700 18px ${FONT_MONO}`;
+        ctx.fillStyle = alertOn ? '#FCD34D' : '#94A3B8';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(f.k, baseCardX + 34, rowY + offset + 43);
+
+        ctx.font = `500 30px ${FONT_SERIF}`;
+        ctx.fillStyle = '#F8FAFC';
+        ctx.fillText(f.v, baseCardX + 200, rowY + offset + 43);
+
+        if (alertOn) {
+          ctx.globalAlpha = clamp(alertU, 0, 1);
+          drawBadge(baseCardX + 1060, rowY + offset + 22, f.note, '#FEF3C7', '#92400E', '#F59E0B');
+        } else if (t >= 6.0 && !f.err) {
+          drawBadge(baseCardX + 1060, rowY + offset + 22, f.note, '#ECFDF5', '#065F46', '#34D399');
+        }
+        ctx.restore();
+      });
+    }
+  }
+
+  // Beat 3 (10.25s -> 16.0s): Cobalt wipe into Crisp Editorial Light Mode + Live UI Plates
+  if (t >= 10.0) {
+    const wipeU = Spring.unit(t - 10.05, 'camera');
+    const paperH = H * clamp(wipeU, 0, 1);
+    if (t >= 10.05) {
+      ctx.save();
+      ctx.fillStyle = COLORS.paper;
+      ctx.fillRect(0, H - paperH, W, paperH);
+      ctx.restore();
+    }
+
+    if (t >= 10.35 && t < 15.82) {
+      const revealU = Spring.unit(t - 10.4, 'heavy');
+      const outFade = t >= 15.50 ? clamp(1 - (t - 15.50) / 0.30, 0, 1) : 1;
+      ctx.save();
+      ctx.globalAlpha = clamp(revealU, 0, 1) * outFade;
+      // Brand header lockup
+      ctx.font = `500 54px ${FONT_SERIF}`;
+      ctx.fillStyle = COLORS.ink;
+      ctx.fillText('CiteGuard', 120, 108);
+      ctx.strokeStyle = COLORS.line; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(378, 68); ctx.lineTo(378, 114); ctx.stroke();
+      ctx.font = `500 26px ${FONT_SANS}`;
+      ctx.fillStyle = COLORS.muted;
+      ctx.fillText('Evidence-first academic reference verification', 404, 102);
+
+      drawBadge(1410, 68, 'Crossref • OpenAlex • arXiv', COLORS.accentSoft, '#1D4ED8', '#BFDBFE');
+      ctx.restore();
+
+      // Three crisp staggered live CiteGuard product plates
+      const cards = [
+        { img: PLATES.v01, title: 'Verified Match — Exact Field Agreement', badge: 'V01', bg: COLORS.verifiedBg, fg: COLORS.verifiedFg, line: COLORS.verifiedLine, start: 10.7, x: 100, y: 175, w: 860 },
+        { img: PLATES.f01, title: 'Metadata Mismatch — Catches Wrong Year & Venue', badge: 'F01', bg: COLORS.mismatchBg, fg: COLORS.mismatchFg, line: COLORS.mismatchLine, start: 12.1, x: 990, y: 175, w: 830 },
+        { img: PLATES.e02, title: 'Retraction Notice — Independent From Identity', badge: 'E02', bg: COLORS.retractBg, fg: COLORS.retractFg, line: COLORS.retractLine, start: 13.6, x: 510, y: 540, w: 900 },
+      ];
+      cards.forEach((card) => {
+        const cu = Spring.unit(t - card.start, 'camera');
+        if (cu <= 0.01) return;
+        const h = card.w * (1620 / 2880);
+        const yOff = (1 - cu) * 50;
+        ctx.save();
+        ctx.globalAlpha = clamp(cu, 0, 1) * outFade;
+        ctx.shadowColor = 'rgba(15, 23, 42, 0.14)';
+        ctx.shadowBlur = 30;
+        ctx.shadowOffsetY = 12;
+        rrect(card.x, card.y + yOff, card.w, h, 14);
+        ctx.fillStyle = COLORS.surface; ctx.fill();
+        ctx.shadowColor = 'transparent';
+        ctx.clip();
+        if (card.img) {
+          ctx.drawImage(card.img, card.x, card.y + yOff, card.w, h);
+        }
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalAlpha = clamp(cu, 0, 1) * outFade;
+        rrect(card.x, card.y + yOff, card.w, h, 14);
+        ctx.strokeStyle = card.line; ctx.lineWidth = 3; ctx.stroke();
+        drawBadge(card.x + 18, card.y + yOff - 20, `${card.badge} · ${card.title}`, card.bg, card.fg, card.line);
+        ctx.restore();
+      });
+    }
+
+    // Beat 4 (15.82s -> 22.0s): Settled Brand End Card / Poster Frame (no double exposure)
+    if (t >= 15.82) {
+      const endU = Spring.unit(t - 15.82, 'camera');
+      const alpha = clamp(endU, 0, 1);
+      ctx.save();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = COLORS.paper;
+      ctx.fillRect(0, 0, W, H);
+
+      // Clean decorative subtle frame border
+      rrect(72, 72, W - 144, H - 144, 24);
+      ctx.fillStyle = COLORS.surface; ctx.fill();
+      ctx.strokeStyle = COLORS.line; ctx.lineWidth = 2; ctx.stroke();
+
+      // Cobalt left editorial rule
+      ctx.fillStyle = COLORS.accent;
+      ctx.fillRect(156, 200, 92, 6);
+
+      // Hero Wordmark
+      const logoU = Spring.unit(t - 15.95, 'heavy');
+      ctx.globalAlpha = alpha * clamp(logoU, 0, 1);
+      ctx.font = `500 124px ${FONT_SERIF}`;
+      ctx.fillStyle = COLORS.ink;
+      ctx.fillText('CiteGuard', 156, 344 + (1 - logoU) * 18);
+
+      ctx.font = `500 42px ${FONT_SANS}`;
+      ctx.fillStyle = COLORS.accent;
+      ctx.fillText('Verify the reference. Inspect the evidence.', 156, 430 + (1 - logoU) * 18);
+
+      // Clean non-overlapping 2-row pill arrangement strictly inside left 920px column
+      const pU = Spring.unit(t - 16.35, 'snappy');
+      ctx.globalAlpha = alpha * clamp(pU, 0, 1);
+      let bx = 156;
+      bx += drawBadge(bx, 496, 'Crossref · OpenAlex · arXiv', COLORS.accentSoft, '#1D4ED8', '#BFDBFE') + 14;
+      drawBadge(bx, 496, 'Field-by-field verification', COLORS.verifiedBg, COLORS.verifiedFg, COLORS.verifiedLine);
+      drawBadge(156, 554, 'Retraction & integrity separation', COLORS.retractBg, COLORS.retractFg, COLORS.retractLine);
+
+      // Real preview plate thumbnail positioned cleanly on right column with ample gap
+      if (PLATES.v01) {
+        const px = 1130, py = 215, pw = 640, ph = pw * (1620 / 2880);
+        ctx.save();
+        ctx.shadowColor = 'rgba(15, 23, 42, 0.12)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
+        rrect(px, py, pw, ph, 14);
+        ctx.fillStyle = '#fff'; ctx.fill();
+        ctx.shadowColor = 'transparent';
+        ctx.clip();
+        ctx.drawImage(PLATES.v01, px, py, pw, ph);
+        ctx.restore();
+        rrect(px, py, pw, ph, 14);
+        ctx.strokeStyle = COLORS.line; ctx.lineWidth = 2; ctx.stroke();
+      }
+
+      // Repo link & bottom credit
+      ctx.font = `500 27px ${FONT_MONO}`;
+      ctx.fillStyle = COLORS.ink;
+      ctx.fillText('https://github.com/Aaryan0612/CiteGuard', 156, 720);
+      ctx.font = `400 23px ${FONT_SANS}`;
+      ctx.fillStyle = COLORS.muted;
+      ctx.fillText('B.Tech CSE — AI Tools & Prompt Engineering  |  Case Study 33', 156, 770);
+      ctx.restore();
+    }
+  }
+
+  drawCaption(t);
+};
+</script>
+</body>
+</html>
