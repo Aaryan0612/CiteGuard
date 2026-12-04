@@ -1,0 +1,49 @@
+flowchart TD
+    U["1. User Input: DOI, Title, BibTeX, or Bibliography"] --> PSEL["2. Select Providers & Options (use_llm_extraction)"]
+    U --> RAW["3. Preserve Immutable raw_input & raw_text"]
+    PSEL --> SEG["4. Deterministic Segmentation & Parsing (APA, IEEE, MLA, BibTeX, DOI, arXiv)"]
+
+    SEG -->|"use_llm_extraction = true AND GEMINI_API_KEY set"| GEM["5a. Optional Gemini EXTRACT-01 (Strict JSON Validation)"]
+    SEG -->|"Disabled or GEMINI_API_KEY unavailable"| DET["5b. Deterministic ParsedCitation + Warnings"]
+    GEM -->|"Valid JSON"| PARSED["Structured ParsedCitation"]
+    GEM -->|"Timeout / Invalid JSON -> Fallback"| DET
+    DET --> PARSED
+
+    PARSED --> ORCH["6. Async Provider Orchestrator (Bounded Concurrency, Cache, Retry-After)"]
+    ORCH --> CR["Crossref API"]
+    ORCH --> OA["OpenAlex API"]
+    ORCH --> ARX["arXiv Atom API"]
+    ORCH --> S2["Semantic Scholar API (Optional)"]
+
+    CR --> TRACE["7. Record ProviderTrace (ok, no_match, rate_limited, timeout, auth_error, error, skipped)"]
+    OA --> TRACE
+    ARX --> TRACE
+    S2 --> TRACE
+
+    TRACE -->|"Timeout / Rate Limit / Error"| PFAIL["Provider Failure Logged (Never Treated as no_match)"]
+    TRACE -->|"ok / no_match"| NORM["8. Candidate Normalization (Original Title Preserved, Biblio Locators & Retraction Signals)"]
+    PFAIL --> NORM
+
+    NORM --> MATCH["9. Field Matching & Comparison (Title, Authors, Year, Venue, DOI, arXiv ID)"]
+    MATCH --> RANK["10. Heuristic Candidate Ranking (0-100 Score, Not a Probability)"]
+    RANK --> CLASS["11. Deterministic Classifier (Policy v1.0.0)"]
+
+    CLASS -->|"Strong Match, Fields Agree"| ST1["verified_match"]
+    CLASS -->|"Strong Match, Material Disagreement"| ST2["metadata_mismatch"]
+    CLASS -->|"Strong Match, Missing Key Fields"| ST3["incomplete"]
+    CLASS -->|"Insufficient Evidence / Provider Outage"| ST4["unresolved (Never Labeled Fabricated)"]
+    CLASS -->|"Close Plausible Candidates or Conflict"| ST5["conflicting_records"]
+
+    ST1 --> FLAGS["12. Separate Integrity Flags (retraction_notice, correction_notice, preprint_vs_published, doi_mismatch, doi_not_resolved, potential_duplicate)"]
+    ST2 --> FLAGS
+    ST3 --> FLAGS
+    ST4 --> FLAGS
+    ST5 --> FLAGS
+
+    FLAGS --> SAFE["Safe Citation Formatter (APA 7, IEEE, BibTeX - Only When Unambiguous & High Identity)"]
+    SAFE --> DB[("13. SQLite Persistence: runs, reference_results, candidate_records, provider_traces, provider_cache, review_events")]
+
+    DB --> UI["14. React Frontend: Results Matrix, Field Diffs, Evidence URLs & Provider Traces"]
+    UI --> REV["15. Human Review: Add Note or Select Alternate Candidate -> Recompute Diffs & Store Audit Event"]
+    REV --> DB
+    DB --> EXP["16. Export Reports: JSON, CSV, or ReportLab PDF"]

@@ -1,0 +1,700 @@
+{
+  "run_id": "636c94c4-ad78-4273-b8b3-be784d30426d",
+  "label": "CS33-SET-05-EDGE-CASES",
+  "created_at": "2026-12-04T20:48:33Z",
+  "completed_at": "2026-12-04T20:48:34Z",
+  "input_mode": "auto",
+  "use_llm_extraction": false,
+  "providers_used": [
+    "crossref",
+    "openalex",
+    "arxiv"
+  ],
+  "processing_time_ms": 441,
+  "stats": {
+    "total": 3,
+    "verified_match": 3,
+    "metadata_mismatch": 0,
+    "incomplete": 0,
+    "unresolved": 0,
+    "conflicting_records": 0,
+    "retraction_alerts": 1
+  },
+  "run_status": "completed",
+  "references": [
+    {
+      "ref_id": "7052d2bd-f42e-494e-951f-3a7d74b47319",
+      "index": 0,
+      "raw_text": "Russinovich, M., Siva Kumar, R. S., & Salem, A. (2026). Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences. arXiv:2607.00738",
+      "parsed": {
+        "raw_text": "Russinovich, M., Siva Kumar, R. S., & Salem, A. (2026). Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences. arXiv:2607.00738",
+        "title": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+        "authors": [
+          "Russinovich, M.",
+          "Siva Kumar, R. S.",
+          "Salem, A."
+        ],
+        "year": 2026,
+        "venue": null,
+        "doi": null,
+        "arxiv_id": "2607.00738",
+        "publication_type": "preprint",
+        "extraction_method": "deterministic",
+        "extraction_warnings": []
+      },
+      "status": "verified_match",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 100.0,
+      "flags": [
+        "preprint_only"
+      ],
+      "explanation": "Submitted fields match the retrieved scholarly record in arxiv ('Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences'). Supporting sources queried: arxiv, crossref, openalex.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+          "verified": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "Russinovich, M.; Siva Kumar, R. S.; Salem, A.",
+          "verified": "Mark Russinovich; Ram Shankar Siva Kumar; Ahmed Salem",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "All submitted authors match the source record in order."
+        },
+        {
+          "field": "year",
+          "submitted": "2026",
+          "verified": "2026",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Publication year matches."
+        },
+        {
+          "field": "venue",
+          "submitted": null,
+          "verified": "arXiv",
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Submitted citation references an arXiv preprint without a journal venue."
+        },
+        {
+          "field": "doi",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes a DOI."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": "2607.00738",
+          "verified": "2607.00738",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "arXiv identifiers match exactly."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_arxiv_242232c46a340260_7052d2bd",
+        "provider": "arxiv",
+        "source_record_id": "2607.00738",
+        "title": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+        "authors": [
+          "Mark Russinovich",
+          "Ram Shankar Siva Kumar",
+          "Ahmed Salem"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "doi": null,
+        "arxiv_id": "2607.00738",
+        "publication_type": "preprint",
+        "url": "http://arxiv.org/abs/2607.00738v2",
+        "match_score": 100.0,
+        "is_retracted": null,
+        "update_notice": "arXiv version v2",
+        "retrieved_at": "2026-12-04T20:48:34Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_openalex_20789bd21241e985_7052d2bd",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W7167112153",
+          "title": "Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences",
+          "authors": [
+            "Mark Russinovich",
+            "Ram Shankar Siva Kumar",
+            "Ahmed Salem"
+          ],
+          "year": 2026,
+          "venue": "arXiv",
+          "doi": "10.48550/arxiv.2607.00738",
+          "arxiv_id": "2607.00738",
+          "publication_type": "preprint",
+          "url": "https://openalex.org/W7167112153",
+          "match_score": 100.0,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_7ba8d8d03cf7fa58_7052d2bd",
+          "provider": "crossref",
+          "source_record_id": "10.2139/ssrn.7643718",
+          "title": "When Citations Lead Nowhere: What Phantom References Reveal about Trust in Science",
+          "authors": [
+            "Chengcheng Han",
+            "Sathiamoorthy Manoharan"
+          ],
+          "year": 2026,
+          "venue": null,
+          "doi": "10.2139/ssrn.7643718",
+          "arxiv_id": null,
+          "publication_type": "posted-content",
+          "url": "https://doi.org/10.2139/ssrn.7643718",
+          "match_score": 51.1,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_d60d7a5e80455515_7052d2bd",
+          "provider": "crossref",
+          "source_record_id": "10.3366/lim.2026.0040",
+          "title": "Hallucinated References, Government Reports, and Managing Your Citations",
+          "authors": [
+            "Sarah A Sutherland"
+          ],
+          "year": 2026,
+          "venue": "Legal Information Management",
+          "doi": "10.3366/lim.2026.0040",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.3366/lim.2026.0040",
+          "match_score": 50.0,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_7dda4022a42510de_7052d2bd",
+          "provider": "crossref",
+          "source_record_id": "10.7717/peerj.7115/table-4",
+          "title": "Table 4: Top 10 co-cited references sorted by the number of citations.",
+          "authors": [],
+          "year": 2019,
+          "venue": null,
+          "doi": "10.7717/peerj.7115/table-4",
+          "arxiv_id": null,
+          "publication_type": "component",
+          "url": "https://doi.org/10.7717/peerj.7115/table-4",
+          "match_score": 49.2,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_05472821cc21f865_7052d2bd",
+          "provider": "crossref",
+          "source_record_id": "10.1145/3819580",
+          "title": "THINKING ISSUES: Hallucinated Citations and the Forgotten Pleasures of References",
+          "authors": [
+            "Randy Connolly"
+          ],
+          "year": 2026,
+          "venue": "ACM Inroads",
+          "doi": "10.1145/3819580",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.1145/3819580",
+          "match_score": 47.8,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": {
+        "apa": "Russinovich, M., Kumar, R. S. S., & Salem, A. (2026). Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences. arXiv. https://arxiv.org/abs/2607.00738",
+        "ieee": "M. Russinovich, R. S. S. Kumar, and A. Salem, \"Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences,\" arXiv, 2026. arXiv:2607.00738.",
+        "bibtex": "@misc{russinovich2026phantom,\n  title = {Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier Conferences},\n  author = {Mark Russinovich and Ram Shankar Siva Kumar and Ahmed Salem},\n  year = {2026},\n  journal = {arXiv},\n  eprint = {2607.00738},\n  archivePrefix = {arXiv},\n  url = {http://arxiv.org/abs/2607.00738v2},\n}"
+      },
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "query.bibliographic=Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier ",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "search=Phantom References: Hallucinated Citations That Survive Peer Review at Top-Tier ",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "arxiv",
+          "status": "ok",
+          "latency_ms": 355,
+          "cached": false,
+          "http_status": 200,
+          "query_summary": "id_list=2607.00738",
+          "error_message": null,
+          "retrieved_count": 1
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_arxiv_242232c46a340260_7052d2bd"
+    },
+    {
+      "ref_id": "88c6dc99-a710-4813-99d3-631b74337b49",
+      "index": 1,
+      "raw_text": "Wakefield, A. J., Murch, S. H., Anthony, A., et al. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. The Lancet, 351(9103), 637–641. https://doi.org/10.1016/S0140-6736(97)11096-0",
+      "parsed": {
+        "raw_text": "Wakefield, A. J., Murch, S. H., Anthony, A., et al. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. The Lancet, 351(9103), 637–641. https://doi.org/10.1016/S0140-6736(97)11096-0",
+        "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+        "authors": [
+          "Wakefield, A. J.",
+          "Murch, S. H.",
+          "Anthony, A."
+        ],
+        "year": 1998,
+        "venue": "The Lancet",
+        "doi": "10.1016/s0140-6736(97)11096-0",
+        "arxiv_id": null,
+        "publication_type": null,
+        "extraction_method": "deterministic",
+        "extraction_warnings": [
+          "Author list contains 'et al.'; remaining co-authors are omitted."
+        ]
+      },
+      "status": "verified_match",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 100.0,
+      "flags": [
+        "retraction_notice",
+        "correction_notice"
+      ],
+      "explanation": "Submitted fields match the retrieved scholarly record in crossref ('Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children'). Independent integrity alert: source metadata indicates this work carries a retraction notice. Note: a published correction or erratum notice is linked to this record. Supporting sources queried: crossref, openalex. Sources returning no match: arxiv.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+          "verified": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "Wakefield, A. J.; Murch, S. H.; Anthony, A. et al.",
+          "verified": "AJ Wakefield; SH Murch; A Anthony; J Linnell; DM Casson; M Malik; M Berelowitz; AP Dhillon; MA Thomson; P Harvey; A Valentine; SE Davies; JA Walker-Smith",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Submitted author prefix matches the source record; 'et al.' recognized as abbreviation."
+        },
+        {
+          "field": "year",
+          "submitted": "1998",
+          "verified": "1998",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Publication year matches."
+        },
+        {
+          "field": "venue",
+          "submitted": "The Lancet",
+          "verified": "The Lancet",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Venue matches (normalized or documented alias)."
+        },
+        {
+          "field": "doi",
+          "submitted": "10.1016/s0140-6736(97)11096-0",
+          "verified": "10.1016/s0140-6736(97)11096-0",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized DOIs match exactly."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes an arXiv identifier."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_crossref_f7cbf754e1c070f6_88c6dc99",
+        "provider": "crossref",
+        "source_record_id": "10.1016/s0140-6736(97)11096-0",
+        "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+        "authors": [
+          "AJ Wakefield",
+          "SH Murch",
+          "A Anthony",
+          "J Linnell",
+          "DM Casson",
+          "M Malik",
+          "M Berelowitz",
+          "AP Dhillon",
+          "MA Thomson",
+          "P Harvey",
+          "A Valentine",
+          "SE Davies",
+          "JA Walker-Smith"
+        ],
+        "year": 1998,
+        "venue": "The Lancet",
+        "doi": "10.1016/s0140-6736(97)11096-0",
+        "arxiv_id": null,
+        "publication_type": "journal-article",
+        "url": "https://doi.org/10.1016/s0140-6736(97)11096-0",
+        "match_score": 100.0,
+        "is_retracted": true,
+        "update_notice": "Correction notice (Correction): https://doi.org/10.1016/s0140-6736(04)15715-2; Retraction notice (Retraction): https://doi.org/10.1016/s0140-6736(10)60175-4; Publisher title prefix indicated retraction/withdrawal (RETRACTED:).",
+        "retrieved_at": "2026-12-04T20:48:33Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_openalex_736ecb82430bdd2c_88c6dc99",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2117847125",
+          "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children",
+          "authors": [
+            "Andrew J. Wakefield",
+            "Simon H Murch",
+            "Andrew Anthony",
+            "John C. Linnell",
+            "David H. Casson",
+            "Mohammad Malik",
+            "Mark Berelowitz",
+            "Amar Paul Dhillon",
+            "MA Thomson",
+            "P Harvey",
+            "Alan R. Valentine",
+            "Susan E. Davies",
+            "JA Walker‐Smith"
+          ],
+          "year": 1998,
+          "venue": "The Lancet",
+          "doi": "10.1016/s0140-6736(97)11096-0",
+          "arxiv_id": null,
+          "publication_type": "article",
+          "url": "https://openalex.org/W2117847125",
+          "match_score": 100.0,
+          "is_retracted": true,
+          "update_notice": "Marked as retracted in OpenAlex.; Publisher title prefix indicated retraction/withdrawal (RETRACTED:).",
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": {
+        "apa": "Wakefield, A., Murch, S., Anthony, A., Linnell, J., Casson, D., Malik, M., Berelowitz, M., Dhillon, A., Thomson, M., Harvey, P., Valentine, A., Davies, S., & Walker-Smith, J. (1998). Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children. The Lancet, 351(9103), 637–641. https://doi.org/10.1016/s0140-6736(97)11096-0",
+        "ieee": "A. Wakefield et al., \"Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children,\" The Lancet, vol. 351, no. 9103, pp. 637–641, 1998, doi: 10.1016/s0140-6736(97)11096-0.",
+        "bibtex": "@article{wakefield1998ileal,\n  title = {Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children},\n  author = {AJ Wakefield and SH Murch and A Anthony and J Linnell and DM Casson and M Malik and M Berelowitz and AP Dhillon and MA Thomson and P Harvey and A Valentine and SE Davies and JA Walker-Smith},\n  year = {1998},\n  journal = {The Lancet},\n  volume = {351},\n  number = {9103},\n  pages = {637--641},\n  doi = {10.1016/s0140-6736(97)11096-0},\n  url = {https://doi.org/10.1016/s0140-6736(97)11096-0},\n}"
+      },
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "DOI=10.1016/s0140-6736(97)11096-0",
+          "error_message": null,
+          "retrieved_count": 1
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "DOI=10.1016/s0140-6736(97)11096-0",
+          "error_message": null,
+          "retrieved_count": 1
+        },
+        {
+          "provider": "arxiv",
+          "status": "no_match",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "ti:\"Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developm\"",
+          "error_message": null,
+          "retrieved_count": 0
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_crossref_f7cbf754e1c070f6_88c6dc99"
+    },
+    {
+      "ref_id": "31303eb4-1c40-4745-866e-94a3a622f701",
+      "index": 2,
+      "raw_text": "He, K., Zhang, X., Ren, S., & Sun, J. (2015). Deep Residual Learning for Image Recognition. arXiv:1512.03385",
+      "parsed": {
+        "raw_text": "He, K., Zhang, X., Ren, S., & Sun, J. (2015). Deep Residual Learning for Image Recognition. arXiv:1512.03385",
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": [
+          "He, K.",
+          "Zhang, X.",
+          "Ren, S.",
+          "Sun, J."
+        ],
+        "year": 2015,
+        "venue": null,
+        "doi": null,
+        "arxiv_id": "1512.03385",
+        "publication_type": "preprint",
+        "extraction_method": "deterministic",
+        "extraction_warnings": []
+      },
+      "status": "verified_match",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 100.0,
+      "flags": [
+        "preprint_vs_published"
+      ],
+      "explanation": "Submitted fields match the retrieved scholarly record in arxiv ('Deep Residual Learning for Image Recognition'). Version note: both an arXiv preprint and a published version exist in retrieved records. Supporting sources queried: arxiv, crossref, openalex.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Deep Residual Learning for Image Recognition",
+          "verified": "Deep Residual Learning for Image Recognition",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "He, K.; Zhang, X.; Ren, S.; Sun, J.",
+          "verified": "Kaiming He; Xiangyu Zhang; Shaoqing Ren; Jian Sun",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "All submitted authors match the source record in order."
+        },
+        {
+          "field": "year",
+          "submitted": "2015",
+          "verified": "2015",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Publication year matches."
+        },
+        {
+          "field": "venue",
+          "submitted": null,
+          "verified": "arXiv",
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Submitted citation references an arXiv preprint without a journal venue."
+        },
+        {
+          "field": "doi",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes a DOI."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": "1512.03385",
+          "verified": "1512.03385",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "arXiv identifiers match exactly."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_arxiv_4627097f8362928c_31303eb4",
+        "provider": "arxiv",
+        "source_record_id": "1512.03385",
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": [
+          "Kaiming He",
+          "Xiangyu Zhang",
+          "Shaoqing Ren",
+          "Jian Sun"
+        ],
+        "year": 2015,
+        "venue": "arXiv",
+        "doi": null,
+        "arxiv_id": "1512.03385",
+        "publication_type": "preprint",
+        "url": "http://arxiv.org/abs/1512.03385v1",
+        "match_score": 100.0,
+        "is_retracted": null,
+        "update_notice": "arXiv version v1",
+        "retrieved_at": "2026-12-04T20:48:34Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_openalex_c4df4eb4b296fd53_31303eb4",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2949650786",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2015,
+          "venue": "arXiv",
+          "doi": "10.48550/arxiv.1512.03385",
+          "arxiv_id": "1512.03385",
+          "publication_type": "preprint",
+          "url": "https://openalex.org/W2949650786",
+          "match_score": 100.0,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_2f99aaa379e73714_31303eb4",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2194775991",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2016,
+          "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+          "doi": "10.1109/cvpr.2016.90",
+          "arxiv_id": null,
+          "publication_type": "conference-paper",
+          "url": "https://openalex.org/W2194775991",
+          "match_score": 97.8,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_9b61a4c81e601b3d_31303eb4",
+          "provider": "crossref",
+          "source_record_id": "10.1109/cvpr.2016.90",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2016,
+          "venue": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "doi": "10.1109/cvpr.2016.90",
+          "arxiv_id": null,
+          "publication_type": "proceedings-article",
+          "url": "https://doi.org/10.1109/cvpr.2016.90",
+          "match_score": 97.8,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_13e6c141b22ec528_31303eb4",
+          "provider": "crossref",
+          "source_record_id": "10.3390/app12188972",
+          "title": "Deep Residual Learning for Image Recognition: A Survey",
+          "authors": [
+            "Muhammad Shafiq",
+            "Zhaoquan Gu"
+          ],
+          "year": 2022,
+          "venue": "Applied Sciences",
+          "doi": "10.3390/app12188972",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.3390/app12188972",
+          "match_score": 55.4,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_741dcdcdf4779d0b_31303eb4",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W4295122555",
+          "title": "Deep Residual Learning for Image Recognition: A Survey",
+          "authors": [
+            "Muhammad Shafiq",
+            "Zhaoquan Gu"
+          ],
+          "year": 2022,
+          "venue": "Applied Sciences",
+          "doi": "10.3390/app12188972",
+          "arxiv_id": null,
+          "publication_type": "article",
+          "url": "https://openalex.org/W4295122555",
+          "match_score": 55.4,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": {
+        "apa": "He, K., Zhang, X., Ren, S., & Sun, J. (2015). Deep Residual Learning for Image Recognition. arXiv. https://arxiv.org/abs/1512.03385",
+        "ieee": "K. He, X. Zhang, S. Ren, and J. Sun, \"Deep Residual Learning for Image Recognition,\" arXiv, 2015. arXiv:1512.03385.",
+        "bibtex": "@misc{he2015deep,\n  title = {Deep Residual Learning for Image Recognition},\n  author = {Kaiming He and Xiangyu Zhang and Shaoqing Ren and Jian Sun},\n  year = {2015},\n  journal = {arXiv},\n  eprint = {1512.03385},\n  archivePrefix = {arXiv},\n  url = {http://arxiv.org/abs/1512.03385v1},\n}"
+      },
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "query.bibliographic=Deep Residual Learning for Image Recognition He",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "search=Deep Residual Learning for Image Recognition",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "arxiv",
+          "status": "ok",
+          "latency_ms": 428,
+          "cached": false,
+          "http_status": 200,
+          "query_summary": "id_list=1512.03385",
+          "error_message": null,
+          "retrieved_count": 1
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_arxiv_4627097f8362928c_31303eb4"
+    }
+  ]
+}

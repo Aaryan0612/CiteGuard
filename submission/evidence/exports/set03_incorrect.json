@@ -1,0 +1,789 @@
+{
+  "run_id": "f4b4d777-fc53-49da-b870-0031c36d886e",
+  "label": "CS33-SET-03-INCORRECT",
+  "created_at": "2026-12-04T20:48:33Z",
+  "completed_at": "2026-12-04T20:48:33Z",
+  "input_mode": "auto",
+  "use_llm_extraction": false,
+  "providers_used": [
+    "crossref",
+    "openalex",
+    "arxiv"
+  ],
+  "processing_time_ms": 417,
+  "stats": {
+    "total": 3,
+    "verified_match": 0,
+    "metadata_mismatch": 3,
+    "incomplete": 0,
+    "unresolved": 0,
+    "conflicting_records": 0,
+    "retraction_alerts": 0
+  },
+  "run_status": "completed",
+  "references": [
+    {
+      "ref_id": "087df93a-0fb0-4f16-8a1b-5d1f3a848501",
+      "index": 0,
+      "raw_text": "Vaswani, A., & Smith, J. (2019). Attention Is All You Need. Nature.",
+      "parsed": {
+        "raw_text": "Vaswani, A., & Smith, J. (2019). Attention Is All You Need. Nature.",
+        "title": "Attention Is All You Need",
+        "authors": [
+          "Vaswani, A.",
+          "Smith, J."
+        ],
+        "year": 2019,
+        "venue": "Nature",
+        "doi": null,
+        "arxiv_id": null,
+        "publication_type": null,
+        "extraction_method": "deterministic",
+        "extraction_warnings": []
+      },
+      "status": "metadata_mismatch",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 68.3,
+      "flags": [
+        "author_mismatch",
+        "year_mismatch",
+        "venue_mismatch",
+        "preprint_vs_published"
+      ],
+      "explanation": "A strong identity match was located in arxiv ('Attention Is All You Need'), but submitted fields disagree on: authors, year, venue. Version note: both an arXiv preprint and a published version exist in retrieved records. Supporting sources queried: arxiv, crossref, openalex. Next step: review the field differences and inspect the evidence URL before accepting a correction.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Attention Is All You Need",
+          "verified": "Attention Is All You Need",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "Vaswani, A.; Smith, J.",
+          "verified": "Ashish Vaswani; Noam Shazeer; Niki Parmar; Jakob Uszkoreit; Llion Jones; Aidan N. Gomez; Lukasz Kaiser; Illia Polosukhin",
+          "similarity": 38.7,
+          "state": "mismatch",
+          "reason": "Submitted author list materially disagrees with the source record (unmatched: Smith, J.)."
+        },
+        {
+          "field": "year",
+          "submitted": "2019",
+          "verified": "2017",
+          "similarity": 0.0,
+          "state": "mismatch",
+          "reason": "Submitted year (2019) disagrees with source year (2017)."
+        },
+        {
+          "field": "venue",
+          "submitted": "Nature",
+          "verified": "arXiv",
+          "similarity": 36.4,
+          "state": "mismatch",
+          "reason": "Submitted venue ('Nature') materially disagrees with source venue ('arXiv')."
+        },
+        {
+          "field": "doi",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes a DOI."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": null,
+          "verified": "1706.03762",
+          "similarity": null,
+          "state": "missing_in_input",
+          "reason": "arXiv identifier omitted in submitted citation."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_arxiv_a1a0262a54cd0bbc_087df93a",
+        "provider": "arxiv",
+        "source_record_id": "1706.03762",
+        "title": "Attention Is All You Need",
+        "authors": [
+          "Ashish Vaswani",
+          "Noam Shazeer",
+          "Niki Parmar",
+          "Jakob Uszkoreit",
+          "Llion Jones",
+          "Aidan N. Gomez",
+          "Lukasz Kaiser",
+          "Illia Polosukhin"
+        ],
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": null,
+        "arxiv_id": "1706.03762",
+        "publication_type": "preprint",
+        "url": "http://arxiv.org/abs/1706.03762v7",
+        "match_score": 68.3,
+        "is_retracted": null,
+        "update_notice": "arXiv version v7",
+        "retrieved_at": "2026-12-04T20:48:33Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_crossref_26c9692a492af200_087df93a",
+          "provider": "crossref",
+          "source_record_id": "10.65215/r5bs2d54",
+          "title": "Attention Is All You Need",
+          "authors": [
+            "Ashish Vaswani",
+            "Noam Shazeer",
+            "Niki Parmar",
+            "Jakob Uszkoreit",
+            "Llion Jones",
+            "Aidan N.Gomez",
+            "Lukasz Kaiser",
+            "Illia Polosukhin"
+          ],
+          "year": 2025,
+          "venue": null,
+          "doi": "10.65215/r5bs2d54",
+          "arxiv_id": null,
+          "publication_type": "posted-content",
+          "url": "https://doi.org/10.65215/r5bs2d54",
+          "match_score": 71.9,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_6e0b54b2876cfa08_087df93a",
+          "provider": "crossref",
+          "source_record_id": "10.65215/ysbyhc05",
+          "title": "Attention Is All You Need",
+          "authors": [
+            "Ashish Vaswani",
+            "Noam Shazeer",
+            "Niki Parmar",
+            "Jakob Uszkoreit",
+            "Llion Jones",
+            "Aidan N.Gomez",
+            "Lukasz Kaiser",
+            "Illia Polosukhin"
+          ],
+          "year": 2025,
+          "venue": null,
+          "doi": "10.65215/ysbyhc05",
+          "arxiv_id": null,
+          "publication_type": "posted-content",
+          "url": "https://doi.org/10.65215/ysbyhc05",
+          "match_score": 71.9,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_20bda77ce59abbb6_087df93a",
+          "provider": "crossref",
+          "source_record_id": "10.65215/nxvz2v36",
+          "title": "Attention Is All You Need",
+          "authors": [
+            "Ashish Vaswani",
+            "Noam Shazeer",
+            "Niki Parmar",
+            "Jakob Uszkoreit",
+            "Llion Jones",
+            "Aidan N.Gomez",
+            "Lukasz Kaiser",
+            "Illia Polosukhin"
+          ],
+          "year": 2025,
+          "venue": null,
+          "doi": "10.65215/nxvz2v36",
+          "arxiv_id": null,
+          "publication_type": "posted-content",
+          "url": "https://doi.org/10.65215/nxvz2v36",
+          "match_score": 71.9,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_571f14a968fd2454_087df93a",
+          "provider": "crossref",
+          "source_record_id": "10.65215/mdcm8z23",
+          "title": "Attention Is All You Need",
+          "authors": [
+            "Ashish Vaswani",
+            "Noam Shazeer",
+            "Niki Parmar",
+            "Jakob Uszkoreit",
+            "Llion Jones",
+            "Aidan N.Gomez",
+            "Lukasz Kaiser",
+            "Illia Polosukhin"
+          ],
+          "year": 2025,
+          "venue": null,
+          "doi": "10.65215/mdcm8z23",
+          "arxiv_id": null,
+          "publication_type": "posted-content",
+          "url": "https://doi.org/10.65215/mdcm8z23",
+          "match_score": 71.9,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_118984e3441451aa_087df93a",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2626778328",
+          "title": "Attention Is All You Need",
+          "authors": [
+            "Ashish Vaswani",
+            "Noam Shazeer",
+            "Niki Parmar",
+            "Jakob Uszkoreit",
+            "Llion Jones",
+            "Aidan N. Gomez",
+            "Łukasz Kaiser",
+            "Illia Polosukhin"
+          ],
+          "year": 2017,
+          "venue": "neural information processing systems",
+          "doi": "10.48550/arxiv.1706.03762",
+          "arxiv_id": "1706.03762",
+          "publication_type": "conference-paper",
+          "url": "https://openalex.org/W2626778328",
+          "match_score": 67.5,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": {
+        "apa": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention Is All You Need. arXiv. https://arxiv.org/abs/1706.03762",
+        "ieee": "A. Vaswani et al., \"Attention Is All You Need,\" arXiv, 2017. arXiv:1706.03762.",
+        "bibtex": "@misc{vaswani2017attention,\n  title = {Attention Is All You Need},\n  author = {Ashish Vaswani and Noam Shazeer and Niki Parmar and Jakob Uszkoreit and Llion Jones and Aidan N. Gomez and Lukasz Kaiser and Illia Polosukhin},\n  year = {2017},\n  journal = {arXiv},\n  eprint = {1706.03762},\n  archivePrefix = {arXiv},\n  url = {http://arxiv.org/abs/1706.03762v7},\n}"
+      },
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "query.bibliographic=Attention Is All You Need Vaswani",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "search=Attention Is All You Need",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "arxiv",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "ti:\"Attention Is All You Need\"",
+          "error_message": null,
+          "retrieved_count": 5
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_arxiv_a1a0262a54cd0bbc_087df93a"
+    },
+    {
+      "ref_id": "8f125d06-66b2-4d4f-93cf-c91739903d84",
+      "index": 1,
+      "raw_text": "Walters, W. H., & Wilder, E. I. (2021). Fabrication and errors in the bibliographic citations generated by ChatGPT. IEEE Access. https://doi.org/10.1109/CVPR.2016.90",
+      "parsed": {
+        "raw_text": "Walters, W. H., & Wilder, E. I. (2021). Fabrication and errors in the bibliographic citations generated by ChatGPT. IEEE Access. https://doi.org/10.1109/CVPR.2016.90",
+        "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+        "authors": [
+          "Walters, W. H.",
+          "Wilder, E. I."
+        ],
+        "year": 2021,
+        "venue": "IEEE Access",
+        "doi": "10.1109/cvpr.2016.90",
+        "arxiv_id": null,
+        "publication_type": null,
+        "extraction_method": "deterministic",
+        "extraction_warnings": []
+      },
+      "status": "metadata_mismatch",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 83.5,
+      "flags": [
+        "doi_mismatch",
+        "year_mismatch",
+        "venue_mismatch"
+      ],
+      "explanation": "A strong identity match was located in crossref ('Fabrication and errors in the bibliographic citations generated by ChatGPT'), but submitted fields disagree on: year, venue, doi. Supporting sources queried: crossref, openalex. Sources returning no match: arxiv. Next step: review the field differences and inspect the evidence URL before accepting a correction.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+          "verified": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "Walters, W. H.; Wilder, E. I.",
+          "verified": "William H. Walters; Esther Isabelle Wilder",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "All submitted authors match the source record in order."
+        },
+        {
+          "field": "year",
+          "submitted": "2021",
+          "verified": "2023",
+          "similarity": 0.0,
+          "state": "mismatch",
+          "reason": "Submitted year (2021) disagrees with source year (2023)."
+        },
+        {
+          "field": "venue",
+          "submitted": "IEEE Access",
+          "verified": "Scientific Reports",
+          "similarity": 34.5,
+          "state": "mismatch",
+          "reason": "Submitted venue ('IEEE Access') materially disagrees with source venue ('Scientific Reports')."
+        },
+        {
+          "field": "doi",
+          "submitted": "10.1109/cvpr.2016.90",
+          "verified": "10.1038/s41598-023-41032-5",
+          "similarity": 0.0,
+          "state": "mismatch",
+          "reason": "Submitted DOI (10.1109/cvpr.2016.90) does not match the source record DOI (10.1038/s41598-023-41032-5)."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes an arXiv identifier."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_crossref_96d01c3cd6a912b4_8f125d06",
+        "provider": "crossref",
+        "source_record_id": "10.1038/s41598-023-41032-5",
+        "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+        "authors": [
+          "William H. Walters",
+          "Esther Isabelle Wilder"
+        ],
+        "year": 2023,
+        "venue": "Scientific Reports",
+        "doi": "10.1038/s41598-023-41032-5",
+        "arxiv_id": null,
+        "publication_type": "journal-article",
+        "url": "https://doi.org/10.1038/s41598-023-41032-5",
+        "match_score": 83.5,
+        "is_retracted": null,
+        "update_notice": null,
+        "retrieved_at": "2026-12-04T20:48:33Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_openalex_e77e08a0ee3daaac_8f125d06",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W4386510404",
+          "title": "Fabrication and errors in the bibliographic citations generated by ChatGPT",
+          "authors": [
+            "William H. Walters",
+            "Esther Isabelle Wilder"
+          ],
+          "year": 2023,
+          "venue": "Scientific Reports",
+          "doi": "10.1038/s41598-023-41032-5",
+          "arxiv_id": null,
+          "publication_type": "article",
+          "url": "https://openalex.org/W4386510404",
+          "match_score": 83.5,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_5dae31fcf906bbca_8f125d06",
+          "provider": "crossref",
+          "source_record_id": "10.1016/0141-6359(94)90219-4",
+          "title": "Diamond Turning: Machine Development and Optical Mirror Fabrication. (Latest citations from the NTIS Bibliographic Database), Published Search",
+          "authors": [],
+          "year": 1994,
+          "venue": "Precision Engineering",
+          "doi": "10.1016/0141-6359(94)90219-4",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.1016/0141-6359(94)90219-4",
+          "match_score": 42.4,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_8c5000a12ccbbbf1_8f125d06",
+          "provider": "crossref",
+          "source_record_id": "10.1108/00907320910982794",
+          "title": "Course instructor perceptions of computer‐generated bibliographic citations",
+          "authors": [
+            "Justine L. Martin"
+          ],
+          "year": 2009,
+          "venue": "Reference Services Review",
+          "doi": "10.1108/00907320910982794",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.1108/00907320910982794",
+          "match_score": 36.4,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_77760e3626a8f05f_8f125d06",
+          "provider": "crossref",
+          "source_record_id": "10.2172/5528358",
+          "title": "Curium:  a bibliographic reference. [185 citations]",
+          "authors": [
+            "Not Given Author"
+          ],
+          "year": 1979,
+          "venue": null,
+          "doi": "10.2172/5528358",
+          "arxiv_id": null,
+          "publication_type": "report",
+          "url": "https://doi.org/10.2172/5528358",
+          "match_score": 35.6,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_5906ad2511413c6d_8f125d06",
+          "provider": "crossref",
+          "source_record_id": "10.1086/602160",
+          "title": "Errors in Bibliographic Citations: A Continuing Problem",
+          "authors": [
+            "James H. Sweetland"
+          ],
+          "year": 1989,
+          "venue": "The Library Quarterly",
+          "doi": "10.1086/602160",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.1086/602160",
+          "match_score": 35.2,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": null,
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "DOI=10.1109/cvpr.2016.90; query.bibliographic=Fabrication and errors in the bibliographic citations generated by ChatGPT Walte",
+          "error_message": null,
+          "retrieved_count": 6
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "DOI=10.1109/cvpr.2016.90; search=Fabrication and errors in the bibliographic citations generated by ChatGPT",
+          "error_message": null,
+          "retrieved_count": 6
+        },
+        {
+          "provider": "arxiv",
+          "status": "no_match",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "ti:\"Fabrication and errors in the bibliographic citations generated by ChatGPT\"",
+          "error_message": null,
+          "retrieved_count": 0
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_crossref_96d01c3cd6a912b4_8f125d06"
+    },
+    {
+      "ref_id": "d984531f-5639-4b35-b8cd-3554935296d2",
+      "index": 2,
+      "raw_text": "Goodfellow, I., Bengio, Y., & Hinton, G. (2018). Deep Residual Learning for Image Recognition. ICML.",
+      "parsed": {
+        "raw_text": "Goodfellow, I., Bengio, Y., & Hinton, G. (2018). Deep Residual Learning for Image Recognition. ICML.",
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": [
+          "Goodfellow, I.",
+          "Bengio, Y.",
+          "Hinton, G."
+        ],
+        "year": 2018,
+        "venue": "ICML",
+        "doi": null,
+        "arxiv_id": null,
+        "publication_type": null,
+        "extraction_method": "deterministic",
+        "extraction_warnings": []
+      },
+      "status": "metadata_mismatch",
+      "resolution_reason": "strong_identity_match",
+      "match_strength": "high",
+      "match_score": 56.2,
+      "flags": [
+        "author_mismatch",
+        "year_mismatch",
+        "venue_mismatch",
+        "preprint_vs_published"
+      ],
+      "explanation": "A strong identity match was located in arxiv ('Deep Residual Learning for Image Recognition'), but submitted fields disagree on: authors, year, venue. Version note: both an arXiv preprint and a published version exist in retrieved records. Supporting sources queried: arxiv, crossref, openalex. Next step: review the field differences and inspect the evidence URL before accepting a correction.",
+      "field_diffs": [
+        {
+          "field": "title",
+          "submitted": "Deep Residual Learning for Image Recognition",
+          "verified": "Deep Residual Learning for Image Recognition",
+          "similarity": 100.0,
+          "state": "match",
+          "reason": "Normalized titles match exactly."
+        },
+        {
+          "field": "authors",
+          "submitted": "Goodfellow, I.; Bengio, Y.; Hinton, G.",
+          "verified": "Kaiming He; Xiangyu Zhang; Shaoqing Ren; Jian Sun",
+          "similarity": 0.0,
+          "state": "mismatch",
+          "reason": "Submitted author list materially disagrees with the source record (unmatched: Goodfellow, I., Bengio, Y., Hinton, G.)."
+        },
+        {
+          "field": "year",
+          "submitted": "2018",
+          "verified": "2015",
+          "similarity": 0.0,
+          "state": "mismatch",
+          "reason": "Submitted year (2018) disagrees with source year (2015)."
+        },
+        {
+          "field": "venue",
+          "submitted": "ICML",
+          "verified": "arXiv",
+          "similarity": 12.2,
+          "state": "mismatch",
+          "reason": "Submitted venue ('ICML') materially disagrees with source venue ('arXiv')."
+        },
+        {
+          "field": "doi",
+          "submitted": null,
+          "verified": null,
+          "similarity": null,
+          "state": "not_comparable",
+          "reason": "Neither input nor source record includes a DOI."
+        },
+        {
+          "field": "arxiv_id",
+          "submitted": null,
+          "verified": "1512.03385",
+          "similarity": null,
+          "state": "missing_in_input",
+          "reason": "arXiv identifier omitted in submitted citation."
+        }
+      ],
+      "selected_candidate": {
+        "candidate_id": "cand_arxiv_4627097f8362928c_d984531f",
+        "provider": "arxiv",
+        "source_record_id": "1512.03385",
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": [
+          "Kaiming He",
+          "Xiangyu Zhang",
+          "Shaoqing Ren",
+          "Jian Sun"
+        ],
+        "year": 2015,
+        "venue": "arXiv",
+        "doi": null,
+        "arxiv_id": "1512.03385",
+        "publication_type": "preprint",
+        "url": "http://arxiv.org/abs/1512.03385v1",
+        "match_score": 56.2,
+        "is_retracted": null,
+        "update_notice": "arXiv version v1",
+        "retrieved_at": "2026-12-04T20:48:33Z"
+      },
+      "alternate_candidates": [
+        {
+          "candidate_id": "cand_crossref_9b61a4c81e601b3d_d984531f",
+          "provider": "crossref",
+          "source_record_id": "10.1109/cvpr.2016.90",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2016,
+          "venue": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+          "doi": "10.1109/cvpr.2016.90",
+          "arxiv_id": null,
+          "publication_type": "proceedings-article",
+          "url": "https://doi.org/10.1109/cvpr.2016.90",
+          "match_score": 60.1,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_2f99aaa379e73714_d984531f",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2194775991",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2016,
+          "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+          "doi": "10.1109/cvpr.2016.90",
+          "arxiv_id": null,
+          "publication_type": "conference-paper",
+          "url": "https://openalex.org/W2194775991",
+          "match_score": 58.2,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_c4df4eb4b296fd53_d984531f",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W2949650786",
+          "title": "Deep Residual Learning for Image Recognition",
+          "authors": [
+            "Kaiming He",
+            "Xiangyu Zhang",
+            "Shaoqing Ren",
+            "Jian Sun"
+          ],
+          "year": 2015,
+          "venue": "arXiv",
+          "doi": "10.48550/arxiv.1512.03385",
+          "arxiv_id": "1512.03385",
+          "publication_type": "preprint",
+          "url": "https://openalex.org/W2949650786",
+          "match_score": 56.2,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_crossref_13e6c141b22ec528_d984531f",
+          "provider": "crossref",
+          "source_record_id": "10.3390/app12188972",
+          "title": "Deep Residual Learning for Image Recognition: A Survey",
+          "authors": [
+            "Muhammad Shafiq",
+            "Zhaoquan Gu"
+          ],
+          "year": 2022,
+          "venue": "Applied Sciences",
+          "doi": "10.3390/app12188972",
+          "arxiv_id": null,
+          "publication_type": "journal-article",
+          "url": "https://doi.org/10.3390/app12188972",
+          "match_score": 52.6,
+          "is_retracted": null,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        },
+        {
+          "candidate_id": "cand_openalex_741dcdcdf4779d0b_d984531f",
+          "provider": "openalex",
+          "source_record_id": "https://openalex.org/W4295122555",
+          "title": "Deep Residual Learning for Image Recognition: A Survey",
+          "authors": [
+            "Muhammad Shafiq",
+            "Zhaoquan Gu"
+          ],
+          "year": 2022,
+          "venue": "Applied Sciences",
+          "doi": "10.3390/app12188972",
+          "arxiv_id": null,
+          "publication_type": "article",
+          "url": "https://openalex.org/W4295122555",
+          "match_score": 52.6,
+          "is_retracted": false,
+          "update_notice": null,
+          "retrieved_at": "2026-12-04T20:48:33Z"
+        }
+      ],
+      "corrected_citations": {
+        "apa": "He, K., Zhang, X., Ren, S., & Sun, J. (2015). Deep Residual Learning for Image Recognition. arXiv. https://arxiv.org/abs/1512.03385",
+        "ieee": "K. He, X. Zhang, S. Ren, and J. Sun, \"Deep Residual Learning for Image Recognition,\" arXiv, 2015. arXiv:1512.03385.",
+        "bibtex": "@misc{he2015deep,\n  title = {Deep Residual Learning for Image Recognition},\n  author = {Kaiming He and Xiangyu Zhang and Shaoqing Ren and Jian Sun},\n  year = {2015},\n  journal = {arXiv},\n  eprint = {1512.03385},\n  archivePrefix = {arXiv},\n  url = {http://arxiv.org/abs/1512.03385v1},\n}"
+      },
+      "provider_traces": [
+        {
+          "provider": "crossref",
+          "status": "ok",
+          "latency_ms": 403,
+          "cached": false,
+          "http_status": 200,
+          "query_summary": "query.bibliographic=Deep Residual Learning for Image Recognition Goodfellow",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "openalex",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "search=Deep Residual Learning for Image Recognition",
+          "error_message": null,
+          "retrieved_count": 5
+        },
+        {
+          "provider": "arxiv",
+          "status": "ok",
+          "latency_ms": 0,
+          "cached": true,
+          "http_status": 200,
+          "query_summary": "ti:\"Deep Residual Learning for Image Recognition\"",
+          "error_message": null,
+          "retrieved_count": 1
+        }
+      ],
+      "human_reviewed": false,
+      "human_note": null,
+      "selected_candidate_id": "cand_arxiv_4627097f8362928c_d984531f"
+    }
+  ]
+}
