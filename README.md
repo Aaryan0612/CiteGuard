@@ -80,6 +80,10 @@ cd frontend && npm test && npm run build
 All Case Study 33 deliverables live under [submission/](submission/README.md):
 - **Final Report PDF:** [submission/CiteGuard_Final_Report.pdf](submission/CiteGuard_Final_Report.pdf)
 - **Demo Script:** [submission/DEMO_SCRIPT.md](submission/DEMO_SCRIPT.md)
+- **8-minute product demo:** [CiteGuard_Submission_Demo.mp4](submission/video/CiteGuard_Submission_Demo.mp4) — full academic walkthrough with embedded captions.
+- **40-second cinematic launch film:** [CiteGuard_Launch_Film.mp4](submission/video/CiteGuard_Launch_Film.mp4) — Sarvam narration, burned-in captions, music, and sound cues.
+- **22-second teaser:** [CiteGuard_Launch_Teaser.mp4](submission/video/CiteGuard_Launch_Teaser.mp4).
+- **Video package:** [storyboard](submission/video/CiteGuard_Storyboard.md), [narration script](submission/video/CiteGuard_Video_Script.md), [poster](submission/video/CiteGuard_Poster.jpg), and [video QA](submission/video/CiteGuard_Video_QA.md).
 - **Evaluation Datasets & Formal Tests:** [ground_truth_reference_sets.json](submission/evaluation/ground_truth_reference_sets.json), [reference_sets.md](submission/evaluation/reference_sets.md), [test_cases.md](submission/evaluation/test_cases.md)
 - **Three-Prompt Comparison:** [prompt_comparison.md](submission/evaluation/prompt_comparison.md)
 - **Workflow Diagrams:** [citeguard_workflow.mmd](submission/diagrams/citeguard_workflow.mmd), [citeguard_workflow.svg](submission/diagrams/citeguard_workflow.svg), [citeguard_workflow.png](submission/diagrams/citeguard_workflow.png)
